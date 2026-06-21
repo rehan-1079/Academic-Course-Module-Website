@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETWORK APPLICATION</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            height: 100vh;
+            background-color: #f4f7fa;
+        }
+
+        .sidebar {
+            width: 250px;
+            background-color: #726657;
+            color: white;
+            height: 100%;
+            padding-top: 20px;
+            position: fixed;
+            overflow-y: auto;
+            scroll-behavior: smooth;
+        }
+
+        .sidebar h2 {
+            font-size: 24px;
+            font-weight: normal;
+            margin: 0;
+            text-align: center;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar li {
+            margin: 15px 0;
+        }
+
+        .sidebar a {
+            text-decoration: none;
+            color: white;
+            padding: 12px;
+            display: block;
+            font-size: 18px;
+            transition: background-color 0.3s;
+            border-radius: 6px;
+        }
+
+        .sidebar a:hover {
+            background-color: #5a4f43;
+        }
+
+        .sidebar .logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .sidebar .logo img {
+            width: 80%;
+            height: auto;
+            display: block;
+        }
+
+        .content {
+            margin-left: 300px;
+            padding: 20px;
+            width: 100%;
+            box-sizing: border-box;
+            overflow-x: hidden;
+        }
+
+        .top-section {
+            text-align: center;
+            background-color: #726657;
+            color: white;
+            padding: 80px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .top-section .text-on-border2 {
+            font-size: 28px;
+            text-align: center;
+            margin: 0;
+            font-weight: normal;
+            letter-spacing: 1px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .sidebar::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        .sidebar::-webkit-scrollbar-thumb {
+            background-color: #8f8f8f;
+            border-radius: 10px;
+            border: 2px solid #726657;
+        }
+
+        .sidebar::-webkit-scrollbar-track {
+            background-color: #f4f4f4;
+            border-radius: 10px;
+        }
+
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .section p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 30px;
+            border-collapse: collapse;
+        }
+
+        table th, table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+            font-size: 16px;
+        }
+
+        table th {
+            background-color: #726657;
+            color: white;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        table tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #726657;
+            color: white;
+            font-size: 14px;
+            margin-top: 40px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <img src="Gif.gif" alt="Logo" class="image-on-border">
+        </div>
+        <h2><b>ICT Project</b></h2>
+        <ul>
+        
+            <li><a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Website%20Ict.html" target="_blank">Home</a></li>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#internet-evolution">Evolution of the Internet</a></li>
+            <li><a href="#searching-internet">Searching the Internet</a></li>
+            <li><a href="#search-strategies">Search Strategies</a></li>
+            <li><a href="#evaluating-results">Evaluating Search Results</a></li>
+            <li><a href="#table">Table of Key Internet Features</a></li>
+        </ul>
+    </div>
+    <div class="content">
+        <div class="top-section">
+            <div class="text-on-border2">Created by Rehan</div>
+        </div>
+        <div class="section" id="overview">
+            <h3>Overview</h3>
+            <p>Networking applications are software programs or systems designed to facilitate communication, data exchange, and collaboration over a network.</p>
+        </div>
+        <div class="section" id="internet-evolution">
+            <h3>Evolution of the Internet</h3>
+            <p>The Internet connects millions of private, public, academic, business, and government networks worldwide, facilitating communication, commerce, and entertainment.</p>
+        </div>
+        <div class="section" id="searching-internet">
+            <h3>Searching the Internet</h3>
+            <p>Searching the Internet involves using search engines and other tools to locate information and resources online.</p>
+        </div>
+        <div class="section" id="search-strategies">
+            <h3>Search Strategies</h3>
+            <p>Effective search strategies include using specific keywords, Boolean operators, and filters to refine results for better accuracy.</p>
+        </div>
+        <div class="section" id="evaluating-results">
+            <h3>Evaluating Search Results</h3>
+            <p>Evaluating search results requires analyzing the credibility, relevance, and accuracy of the information retrieved to ensure reliability.</p>
+        </div>
+        <div class="section" id="table">
+        </div>
+        <div class="section">
+            <h3>Table of Key Internet Features</h3>
+            <p>This table highlights various key features of the Internet and their significance in today’s digital world.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Description</th>
+                        <th>Importance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Search Engines</td>
+                        <td>Tools that allow users to search for content across the Internet.</td>
+                        <td>High</td>
+                    </tr>
+                    <tr>
+                        <td>Cloud Storage</td>
+                        <td>Online services for storing and managing files and data.</td>
+                        <td>Medium</td>
+                    </tr>
+                    <tr>
+                        <td>Online Communication</td>
+                        <td>Methods of communicating with others through email, chat, video, etc.</td>
+                        <td>High</td>
+                    </tr>
+                    <tr>
+                        <td>Social Media</td>
+                        <td>Platforms that allow users to interact, share content, and connect socially.</td>
+                        <td>High</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <footer>
+            <p>&copy; 2024 ICT Project by Rehan</p>
+        </footer>
+    </div>
+    <script>
+        
+        document.querySelectorAll('.sidebar a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                
+                if (this.getAttribute('href') !== "file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Website%20Ict.html") {
+                    e.preventDefault(); 
+
+                    const targetId = this.getAttribute('href').substring(1); 
+                    const targetElement = document.getElementById(targetId); 
+
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

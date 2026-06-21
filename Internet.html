@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTERNET</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #f4f7fa, #e1e1e1);
+            color: #333;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .sidebar {
+            width: 250px;
+            background: rgba(114, 102, 87, 1);
+            height: 100vh;
+            color: #fff;
+            position: fixed;
+            top: 0;
+            left: 0;
+            padding: 20px 10px;
+            box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+            overflow-y: auto;
+            scrollbar-width: thin;
+            scrollbar-color: #8f8f8f #f4f4f4;
+        }
+
+        .sidebar::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .sidebar::-webkit-scrollbar-thumb {
+            background-color: #8f8f8f;
+            border-radius: 10px;
+        }
+
+        .sidebar::-webkit-scrollbar-track {
+            background-color: #f4f4f4;
+            border-radius: 10px;
+        }
+
+        .sidebar .logo img {
+            display: block;
+            margin: 0 auto 20px;
+            width: 80%;
+            height: auto;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar a {
+            display: block;
+            text-decoration: none;
+            color: #fff;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 500;
+            transition: background 0.3s ease, transform 0.3s ease;
+            margin-bottom: 12px;
+        }
+
+        .sidebar a:hover {
+            background: #fff;
+            color: rgba(114, 102, 87, 1);
+            transform: translateX(5px);
+        }
+
+        .content {
+            margin-left: 250px;
+            padding: 30px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            width: 100%;
+        }
+
+        .top-section {
+            text-align: center;
+            background: rgba(114, 102, 87, 1);
+            color: #fff;
+            padding: 80px 0 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+            margin-left: 30px;
+        }
+
+        .image-on-border {
+            margin-top: -60px;
+            width: 120px;
+            height: 120px;
+            border: none;
+        }
+
+        .top-section .text-on-border2 {
+            font-size: 28px;
+            position: relative;
+            top: -28px;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        .top-section .text-on-border2 {
+            font-size: 28px;
+            margin-top: 10px;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #444;
+            font-size: 32px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+            color: #333;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        td {
+            background-color: #fafafa;
+            color: #555;
+            font-size: 16px;
+        }
+
+        tr:nth-child(even) td {
+            background-color: #f1f1f1;
+        }
+
+        tr:hover {
+            background-color: #eef;
+        }
+
+        tr:hover td {
+            color: #444;
+            font-weight: bold;
+        }
+
+        footer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            background: rgba(114, 102, 87, 1);
+            color: white;
+            font-size: 14px;
+            margin-top: 40px;
+            border-radius: 10px;
+            width: 97%;
+        }
+
+        footer p {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <img src="Gif.gif" alt="Logo" class="image-on-border">
+        </div>
+        <h2>ICT Project</h2>
+        <ul>
+            <li><a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Website%20Ict.html">Home</a></li>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#internet-evolution">Evolution of the Internet</a></li>
+            <li><a href="#searching-internet">Searching the Internet</a></li>
+            <li><a href="#search-strategies">Search Strategies</a></li>
+            <li><a href="#evaluating-results">Evaluating Search Results</a></li>
+            <li><a href="#browsers">Browsers</a></li>
+            <li><a href="#cloud-computing">Cloud Computing</a></li>
+            <li><a href="#beyond-browsing">Beyond Browsing and E-Mail</a></li>
+            <li><a href="#online-communication">Other Types of Online Communications</a></li>
+            <li><a href="#social-networking">Social Networking/Social Media</a></li>
+            <li><a href="#online-shopping">Online Shopping and Investing</a></li>
+            <li><a href="#online-entertainment">Online Entertainment</a></li>
+            <li><a href="#online-news">Online News, Reference, and Information</a></li>
+            <li><a href="#online-education">Online Education and Writing</a></li>
+            <li><a href="#freelancing">Freelancing</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <div class="top-section">
+            <div class="text-on-border2">Created by Rehan</div>
+        </div>
+        <h2>ICT Topics Overview</h2>
+        <p>The following table outlines various topics related to Information and Communication Technology (ICT), categorized into different types to help understand their purpose and relevance in the digital age:</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Topic</th>
+                    <th>Type</th>
+                    <th>Explanation</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Evolution of the Internet</td>
+                    <td>Communication Technology</td>
+                    <td>The Internet evolved from ARPANET to a global network, transforming communication, business, and social interactions.</td>
+                </tr>
+                <tr>
+                    <td>Searching the Internet</td>
+                    <td>Information Retrieval</td>
+                    <td>Searching the web through search engines like Google allows users to find specific information and resources online.</td>
+                </tr>
+                <tr>
+                    <td>Search Sites</td>
+                    <td>Web Services</td>
+                    <td>Search engines like Google and Bing index web pages and provide results based on algorithms and keywords.</td>
+                </tr>
+                <tr>
+                    <td>Search Strategies</td>
+                    <td>Information Retrieval Techniques</td>
+                    <td>Advanced techniques like Boolean search operators help refine results to find more relevant information.</td>
+                </tr>
+                <tr>
+                    <td>Evaluating Search Results</td>
+                    <td>Critical Thinking</td>
+                    <td>Assessing the credibility of search results involves checking the source's reliability, authority, and publication date.</td>
+                </tr>
+                <tr>
+                    <td>Browsers</td>
+                    <td>Software Tools</td>
+                    <td>Web browsers like Chrome and Firefox are tools used to navigate the web and display web pages.</td>
+                </tr>
+                <tr>
+                    <td>Cloud Computing</td>
+                    <td>Data Storage and Services</td>
+                    <td>Cloud computing allows users to store data and access computing power remotely via services like AWS and Google Cloud.</td>
+                </tr>
+                <tr>
+                    <td>Beyond Browsing and E-Mail</td>
+                    <td>Internet Utilities</td>
+                    <td>Tools like file sharing, collaboration apps (Google Docs), and video conferencing (Zoom) extend the functionality of the internet.</td>
+                </tr>
+                <tr>
+                    <td>Other Types of Online Communications</td>
+                    <td>Communication Platforms</td>
+                    <td>Instant messaging (WhatsApp) and video conferencing (Zoom) are examples of platforms enabling real-time online communication.</td>
+                </tr>
+                <tr>
+                    <td>Social Networking/Social Media</td>
+                    <td>Social Interaction</td>
+                    <td>Platforms like Facebook, Instagram, and Twitter allow users to share content and connect with others globally.</td>
+                </tr>
+                <tr>
+                    <td>Online Shopping and Investing</td>
+                    <td>E-Commerce and Finance</td>
+                    <td>Online platforms like Amazon and eBay facilitate e-commerce, while services like Robinhood enable online investing.</td>
+                </tr>
+                <tr>
+                    <td>Online Entertainment</td>
+                    <td>Leisure and Media</td>
+                    <td>Streaming services like Netflix and YouTube offer entertainment through movies, music, and online gaming.</td>
+                </tr>
+                <tr>
+                    <td>Online News, Reference, and Information</td>
+                    <td>Media and Knowledge</td>
+                    <td>Websites like CNN, Wikipedia, and Britannica provide news and reference material on various topics.</td>
+                </tr>
+                <tr>
+                    <td>Online Education and Writing</td>
+                    <td>Learning and Publishing</td>
+                    <td>Platforms like Coursera and WordPress allow users to take courses and publish articles or blogs online.</td>
+                </tr>
+                <tr>
+                    <td>Freelancing</td>
+                    <td>Work and Economy</td>
+                    <td>Freelancing platforms like Upwork and Fiverr enable people to offer services such as writing, programming, and design on a contract basis.</td>
+                </tr>
+            </tbody>
+        </table>
+        <footer>
+            <p>&copy; 2024 ICT Project by Rehan</p>
+        </footer>
+    </div>
+</body>
+</html>

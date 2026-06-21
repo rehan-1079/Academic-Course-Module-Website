@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Topics</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .top-border {
+            border-top: 120px solid rgba(114, 102, 87, 1);
+            width: 100%;
+            position: relative;
+        }
+        .image-on-border {
+            position: absolute;
+            top: -57px;
+            left: 4%;
+            transform: translate(-50%, -50%);
+            width: 115px;
+            height: 100px;
+        }
+        .text-on-border {
+            position: absolute;
+            top: -59px;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .text-on-border2 {
+            position: absolute;
+            top: -59px;
+            left: 10%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .home-button {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            background-color: rgba(114, 102, 87, 1);
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 10px 25px;
+            border-radius: 30px;
+            border: 2px solid #fff;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+        .home-button:hover {
+            background-color:rgba(114, 102, 87, 1);
+            color: #f9f9f9;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+        .container {
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex: 1;
+        }
+        h2 {
+            text-align: center;
+            color: #4d4d4d;
+            font-size: 32px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+            text-align: center;
+        }
+        ul li {
+            margin: 10px 0;
+        }
+        ul li a {
+            text-decoration: none;
+            font-size: 20px;
+            color: rgba(114, 102, 87, 1);
+            padding: 12px 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            transition: background 0.3s, transform 0.3s;
+            display: inline-block;
+        }
+        ul li a:hover {
+            background-color: rgba(114, 102, 87, 1);
+            color: #fff;
+            transform: translateY(-5px);
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(114, 102, 87, 1);
+            color: white;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-border">
+        <a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Website%20Ict.html" class="home-button">Back</a>
+        <img src="Gif.gif" alt="Image on Border" class="image-on-border">
+        <span class="text-on-border">ICT PROJECT</span>
+        <span class="text-on-border2">Rehan</span>
+    </div>
+
+    <div class="container">
+        <h2>Advanced Topics</h2>
+        <ul>
+            <li><a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Ai.html" >AI (Artificial Intelligence)</a></li>
+            <li><a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/DS.html" >Data Science</a></li>
+            <li><a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Cloud%20Computing.html" >Cloud Computing</a></li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2024 ICT Project by Rehan</p>
+    </div>
+</body>
+</html>

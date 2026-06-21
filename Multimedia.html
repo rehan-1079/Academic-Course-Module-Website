@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia and Computer Graphics Explanation</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .top-border {
+            border-top: 120px solid rgba(114, 102, 87, 1);
+            width: 100%;
+            position: relative;
+            background-color: #f4f4f9;
+            padding-bottom: 50px;
+        }
+        .image-on-border {
+            position: absolute;
+            top: -55px;
+            left: 4%;
+            transform: translate(-50%, -50%);
+            width: 115px;
+            height: 100px;
+            border-radius: 50%;
+        }
+        .text-on-border {
+            position: absolute;
+            top: -59px;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .text-on-border2 {
+            position: absolute;
+            top: -59px;
+            left: 10%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .home-button {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            background-color: rgba(114, 102, 87, 1);
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 10px 25px;
+            border-radius: 30px;
+            border: 2px solid #fff;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+        .home-button:hover {
+            background-color: rgba(114, 102, 87, 1);
+            color: #f9f9f9;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            flex: 1;
+        }
+        .section {
+            background: linear-gradient(145deg, #fff, #e6e6e6);
+            border-radius: 15px;
+            padding: 30px;
+            width: 100%;
+            max-width: 380px;
+            flex: 1;
+            text-align: center;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+        }
+        .section img {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            color: rgba(114, 102, 87, 1);
+            margin: 20px 0 40px;
+        }
+        h2 {
+            font-size: 22px;
+            color: rgba(114, 102, 87, 1);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+        h3 {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+        footer {
+            text-align: center;
+            padding: 35px;
+            background-color: rgba(114, 102, 87, 1);
+            color: white;
+            margin-top: auto;
+        }
+        footer p {
+            color: #ffffff !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-border">
+        <a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Website%20Ict.html" class="home-button">Home</a>
+        <img src="Gif.gif" alt="Project Logo" class="image-on-border">
+        <div class="text-on-border">ICT PROJECT</div>
+        <div class="text-on-border2">Rehan</div>
+    </div>
+
+    <h1>Multimedia and Computer Graphics Explanation</h1>
+
+    <div class="container">
+        <div class="section">
+            <img src="DALL·E 2025-01-01 16.12.20 - A modern multimedia logo design in pine cone color tones, incorporating elements like audio waves, video frames, and abstract shapes to represent text.webp" alt="Multimedia">
+            <h2>What is Multimedia?</h2>
+            <h3>Multimedia combines text, images, audio, video, and animation to create dynamic, engaging content for communication and interaction.</h3>
+        </div>
+        <div class="section">
+            <img src="DALL·E 2025-01-01 16.49.45 - A sleek and modern icon representing computer graphics, designed with a color palette inspired by pine cone tones (earthy browns, subtle greens, and n.webp" alt="Computer Graphics">
+            <h2>Computer Graphics</h2>
+            <h3>Computer Graphics involves creating and manipulating visual content using computers, widely used in design, gaming, and media.</h3>
+        </div>
+        <div class="section">
+            <img src="DALL·E 2025-01-01 16.52.30 - A simple and minimalistic icon representing computer vision, featuring an abstract eye design with clean and geometric lines. The icon is in pine cone.webp" alt="Computer Vision">
+            <h2>Computer Vision</h2>
+            <h3>Computer Vision enables computers to interpret visual information for tasks like facial recognition, self-driving cars, and analytics.</h3>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2024 ICT Project by Rehan
+    </footer>
+</body>
+</html>

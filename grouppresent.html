@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Computing</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #f4f7fa, #e1e1e1);
+            color: #333;
+            display: flex;
+        }
+
+        .sidebar {
+            width: 250px;
+            background: rgba(114, 102, 87, 1);
+            height: 100vh;
+            color: #fff;
+            position: fixed;
+            padding: 20px 10px;
+            box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+            overflow-y: scroll;  /* Make the sidebar scrollable */
+            overflow-x: hidden;
+            transition: width 0.3s ease;
+        }
+
+        /* Custom Scrollbar Styling */
+        .sidebar::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        .sidebar::-webkit-scrollbar-thumb {
+            background: rgba(114, 102, 87, 1);
+            border-radius: 10px;
+            border: 3px solid #fff; /* Add a white border to make the thumb stand out */
+        }
+
+        .sidebar::-webkit-scrollbar-thumb:hover {
+            background: #704b39; /* Change the thumb color on hover */
+        }
+
+        .sidebar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar li {
+            margin: 15px 0;
+        }
+
+        .sidebar a {
+            display: block;
+            text-decoration: none;
+            color: #fff;
+            padding: 12px 0;
+            text-align: center;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 500;
+            transition: background 0.3s, transform 0.3s;
+            line-height: 36px;
+            height: 36px;
+        }
+
+        .sidebar a:hover {
+            background: #fff;
+            color: rgba(114, 102, 87, 1);
+            transform: translateX(5px);
+        }
+
+        .content {
+            margin-left: 250px;
+            padding: 20px;
+            width: calc(100% - 250px);
+            transition: margin-left 0.3s ease;
+        }
+
+        .top-section {
+            text-align: center;
+            background: rgba(114, 102, 87, 1);
+            color: #fff;
+            padding: 40px 0 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+            width: 110%; /* Decreases the width to 80% of the container */
+    max-width: 1000px; /* Sets a maximum width */
+    margin: 0 auto; /* Centers the section horizontally */
+        }
+
+        .text-on-border {
+            font-size: 38px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+            letter-spacing: 2px;
+        }
+
+        .explanation {
+            background: #fff;
+            padding: 20px;
+            margin: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            line-height: 1.8;
+        }
+
+        .explanation h2 {
+            color: #714f3b;
+            font-size: 28px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid rgba(114, 102, 87, 0.5);
+            padding-bottom: 5px;
+        }
+
+        .explanation p {
+            color: #555;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(114, 102, 87, 1);
+            color: white;
+            font-size: 14px;
+            margin-top: 40px;
+            border-radius: 10px;
+            width: 100%; /* Decreases the width to 80% of the container */
+        max-width: 1000px; /* Sets a maximum width */
+        margin: 0 auto; /* Centers the section horizontally */
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <ul>
+            <li><a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Introdcution%20CC.html">Introduction</a></li>
+            <li><a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Types%20of%20cloud%20services.html">Cloud Model Overview</a></li>
+            <li><a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/GP%20TEMP.html">Cloud Innovation and Uses</a></li>
+            <li><a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Benefits%20of%20cloud%20computing.html">Cloud Insights</a></li>
+            <li><a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Cloud%20evolution.html">Cloud Evolution</a></li>
+         
+            
+
+         
+        </ul>
+    </div>
+    <div class="content">
+        <div class="top-section">
+            <div class="text-on-border">CLOUD COMPUTING</div>
+        </div>
+        
+        <div class="explanation">
+            <h2>1. Introduction to Cloud Computing</h2>
+            <p>Cloud computing is a technology that allows you to access computing resources over the internet. It evolved from distributed computing and virtualization technologies, making data accessible from anywhere.</p>
+
+            <h2>2. Benefits of Cloud Computing</h2>
+            <p>Key benefits include cost efficiency, scalability, flexibility, improved collaboration, and disaster recovery. Cloud computing eliminates the need for physical infrastructure, making it ideal for businesses of all sizes.</p>
+
+            <h2>3. Types of Cloud Computing Services</h2>
+            <p>
+                <strong>IaaS:</strong> Provides virtualized computing resources.<br>
+                <strong>PaaS:</strong> A platform for developing and deploying applications.<br>
+                <strong>SaaS:</strong> Software delivered over the internet, like email and CRM tools.
+            </p>
+
+            <h2>4. Cloud Deployment Models</h2>
+            <p>Cloud deployment models include Public Cloud, Private Cloud, Hybrid Cloud, and Community Cloud, each catering to different user needs and privacy requirements.</p>
+
+            <h2>5. Applications of Cloud Computing</h2>
+            <p>Applications range from cloud storage services like Dropbox to AI and big data analytics platforms that rely on cloud infrastructure for scalability.</p>
+
+            <h2>6. Cloud Computing Technologies</h2>
+            <p>Technologies like virtualization, containerization, and serverless computing power cloud environments, enabling efficient and scalable resource use.</p>
+
+            <h2>7. Challenges of Cloud Computing</h2>
+            <p>Challenges include data security, privacy, and potential downtime. Addressing these concerns is critical for widespread adoption.</p>
+
+            <h2>8. Popular Cloud Service Providers</h2>
+            <p>Leading providers include Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform, and IBM Cloud, each offering unique capabilities.</p>
+
+            <h2>9. Emerging Trends in Cloud Computing</h2>
+            <p>Trends include multi-cloud strategies, sustainability efforts, and quantum computing integration, shaping the future of cloud technologies.</p>
+
+            <h2>10. Future of Cloud Computing</h2>
+            <p>Cloud computing will continue to drive innovation, enabling digital transformation and supporting advancements in AI and IoT technologies.</p>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 ICT Project</p>
+        </footer>
+    </div>
+</body>
+</html>

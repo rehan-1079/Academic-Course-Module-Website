@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Explanation</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .top-border {
+            border-top: 120px solid rgba(114, 102, 87, 1);
+            width: 100%;
+            position: relative;
+            background: linear-gradient(to right, rgba(114, 102, 87, 0.8), rgba(85, 70, 60, 0.7));
+        }
+        .image-on-border {
+            position: absolute;
+            top: -60px;
+            left: 4%;
+            transform: translate(-50%, -50%);
+            width: 115px;
+            height: 100px;
+            border-radius: 8px;
+        }
+        .text-on-border {
+            position: absolute;
+            top: -59px;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #fff;
+            font-size: 30px;
+            font-weight: bold;
+        }
+        .text-on-border2 {
+            position: absolute;
+            top: -59px;
+            left: 10%;
+            transform: translate(-50%, -50%);
+            color: #fff;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        h1 {
+            font-size: 40px;
+            text-align: center;
+            color: rgba(114, 102, 87, 1);
+            margin: 20px 0;
+        }
+        section {
+            width: 90%;
+            max-width: 1200px;
+            margin: 20px 0;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+        h2 {
+            font-size: 26px;
+            color: rgba(114, 102, 87, 1);
+        }
+        p, ul li {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+        ul {
+            list-style-type: square;
+            margin-left: 20px;
+        }
+        .section-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .section-content img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        .section-content img:hover {
+            transform: scale(1.05);
+        }
+        .text-container {
+            flex: 1;
+            min-width: 300px;
+        }
+        footer {
+            width: 100%;
+            display: grid;
+            place-items: center;
+            padding: 35px;
+            background-color: rgba(114, 102, 87, 1);
+            color: white;
+            box-sizing: border-box;
+        }
+        footer p {
+            margin: 0;
+            color: #ffffff !important;
+            font-size: 16px;
+        }
+        .home-button {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            background-color: rgba(114, 102, 87, 1);
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 12px 30px;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+        }
+        .home-button:hover {
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="top-border">
+        <a href="Website%20Ict.html" class="home-button">Home</a>
+        <img src="Gif.gif" alt="ICT Project Logo" class="image-on-border">
+        <span class="text-on-border">ICT PROJECT</span>
+        <span class="text-on-border2">Rehan</span>
+    </div>
+
+    <h1>E-Commerce Explanation</h1>
+
+    <section>
+        <div class="section-content">
+            <div class="text-container">
+                <h2>What is E-commerce?</h2>
+                <p>E-commerce is the buying and selling of goods or services over the internet. It enables transactions ranging from transferring money to exchanging data.</p>
+            </div>
+            <img src="ecommerce.jpg" alt="E-commerce">
+        </div>
+    </section>
+
+    <section>
+        <div class="section-content">
+            <div class="text-container">
+                <h2>Advantages</h2>
+                <ul>
+                    <li><strong>Convenience:</strong> Shop anytime, anywhere.</li>
+                    <li><strong>Global Reach:</strong> Sell globally.</li>
+                    <li><strong>Cost-effective:</strong> Lower business expenses.</li>
+                </ul>
+            </div>
+            <img src="advantages e commerce.png" alt="Advantages">
+        </div>
+    </section>
+
+    <section>
+        <div class="section-content">
+            <div class="text-container">
+                <h2>Disadvantages</h2>
+                <ul>
+                    <li><strong>Security Risks:</strong> Data theft and fraud.</li>
+                    <li><strong>No Personal Interaction:</strong> No face-to-face shopping experience.</li>
+                </ul>
+            </div>
+            <img src="Disadvantages-Of-Ecommerce-2.jpg" alt="Disadvantages">
+        </div>
+    </section>
+
+    <section>
+        <div class="section-content">
+            <div class="text-container">
+                <h2>Business Models</h2>
+                <p><strong>B2C:</strong> Business to consumer (e.g., Amazon).<br><strong>B2B:</strong> Business to business (e.g., Alibaba).</p>
+            </div>
+            <img src="b2b_grey.png" alt="Business Models">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 ICT Project by Rehan</p>
+    </footer>
+</body>
+</html>

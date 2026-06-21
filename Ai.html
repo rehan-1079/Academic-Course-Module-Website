@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Explanation</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            color: rgba(114, 102, 87, 1);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .top-border {
+            border-top: 120px solid rgba(114, 102, 87, 1);
+            width: 100%;
+            position: relative;
+            background-color: #f4f4f9;
+        }
+        .image-on-border {
+            position: absolute;
+            top: -55px;
+            left: 4%;
+            transform: translate(-50%, -50%);
+            width: 115px;
+            height: 100px;
+        }
+        .text-on-border {
+            position: absolute;
+            top: -59px;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        .text-on-border2 {
+            position: absolute;
+            top: -59px;
+            left: 10%;
+            transform: translate(-50%, -50%);
+            color: #fff;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .home-button {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            background-color: rgba(114, 102, 87, 0.6);
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 10px 25px;
+            border-radius: 30px;
+            border: 2px solid #fff;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+        .home-button:hover {
+            background-color: rgba(114, 102, 87, 0.6);
+            color: #f9f9f9;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+        .container {
+            padding: 20px;
+            max-width: 1000px;
+            margin: 20px auto;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .section {
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            transition: all 0.3s ease; 
+    background-color: #fff; 
+    border-radius: 10px; 
+}
+.section:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); 
+    background-color: #f9f9f9; 
+}
+        .section img {
+            flex-shrink: 0;
+            width: 150px;
+            height: 150px;
+            border-radius: 8px;
+            object-fit: cover;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        .text-content {
+            flex: 1;
+        }
+        h2, h3 {
+            color: rgba(114, 102, 87, 1);
+        }
+        h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        p, ul {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #555;
+        }
+        ul {
+            margin: 10px 0 0 20px;
+            list-style-type: disc;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(114, 102, 87, 1);
+            color: #fff;
+        }
+        footer p {
+            color: #ffffff !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-border">
+        <a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Advanced%20Topics.html" class="home-button">Back</a>
+        <img src="Gif.gif" alt="Image on Border" class="image-on-border">
+        <span class="text-on-border">ICT PROJECT</span>
+        <div class="text-on-border2">Rehan</div>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <img src="Ai intro.png" alt="AI Introduction">
+            <div class="text-content">
+                <h2>What is Artificial Intelligence (AI)?</h2>
+                <p>Artificial Intelligence (AI) is the technology that allows machines to think and act like humans. It helps machines perform tasks such as understanding speech, recognizing images, solving problems, and more.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="narrow Ai.png" alt="Narrow AI">
+            <div class="text-content">
+                <h2>Narrow AI</h2>
+                <p>Narrow AI, also called Weak AI, is designed to do specific tasks, like playing chess, recognizing voices, or driving cars. It is used in things like virtual assistants (Siri or Alexa) and recommendation systems on Netflix or YouTube.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="pixelcut-export.png" alt="General AI">
+            <div class="text-content">
+                <h2>General AI</h2>
+                <p>General AI is still an idea. It means creating machines that can do any intellectual task that humans can, such as thinking, learning, and solving problems on their own.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="Core.png" alt="Core Technologies">
+            <div class="text-content">
+                <h2>Core Technologies of AI</h2>
+                <ul>
+                    <li>Machine Learning (ML): Computers learn from data and improve over time.</li>
+                    <li>Deep Learning: Neural networks solve complex tasks like speech recognition.</li>
+                    <li>Natural Language Processing (NLP): Machines understand and generate human language.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <img src="Ai Applications.png" alt="AI Applications">
+            <div class="text-content">
+                <h2>Applications of AI</h2>
+                <ul>
+                    <li>Healthcare: Diagnosing diseases and suggesting treatments.</li>
+                    <li>Finance: Detecting fraud and managing investments.</li>
+                    <li>Automotive: Powering self-driving cars.</li>
+                    <li>Retail: Recommending products based on shopping habits.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 ICT Project by Rehan</p>
+    </footer>
+</body>
+</html>

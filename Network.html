@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETWORK</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #f4f7fa, #e1e1e1);
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .sidebar {
+            width: 250px;
+            background: rgba(114, 102, 87, 1);
+            height: 100vh;
+            color: #fff;
+            position: fixed;
+            top: 0;
+            left: 0;
+            padding: 20px 10px;
+            box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+            overflow-y: scroll;
+            scrollbar-width: thin;
+            scrollbar-color: #8f8f8f #f4f4f4;
+        }
+
+        .sidebar::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .sidebar::-webkit-scrollbar-thumb {
+            background-color: #8f8f8f;
+            border-radius: 10px;
+        }
+
+        .sidebar::-webkit-scrollbar-track {
+            background-color: #f4f4f4;
+            border-radius: 10px;
+        }
+
+        .sidebar .logo img {
+            display: block;
+            margin: 0 auto 10px;
+            width: 80%;
+            height: auto;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar a {
+            display: block;
+            text-decoration: none;
+            color: #fff;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 500;
+            transition: background 0.3s ease, transform 0.3s ease;
+            margin-bottom: 12px;
+        }
+
+        .sidebar a:hover {
+            background: #fff;
+            color: rgba(114, 102, 87, 1);
+            transform: translateX(5px);
+        }
+
+        .sidebar ul ul {
+            display: none;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar ul li:hover > ul {
+            display: block;
+            background: rgba(114, 102, 87, 0.8);
+            border-radius: 8px;
+            margin-top: 8px;
+        }
+
+        .sidebar ul li {
+            position: relative;
+        }
+
+        .content {
+            margin-left: 250px;
+            padding: 30px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            background: #f9f9f9;
+            box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+        }
+
+        .top-section {
+            text-align: center;
+            background: rgba(114, 102, 87, 1);
+            color: #fff;
+            padding: 50px 0 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+            margin-bottom: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .top-section .text-on-border {
+            font-size: 40px;
+            font-weight: bold;
+            text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+            letter-spacing: 2px;
+        }
+
+        .top-section .text-on-border2 {
+            font-size: 28px;
+            margin-top: 15px;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+            color: #444;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .section h3 {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #666;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: rgba(114, 102, 87, 1);
+            color: white;
+            font-size: 16px;
+            margin-top: 40px;
+            border-radius: 10px;
+        }
+
+        .content-item img {
+            margin-right: 10px;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+
+        table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <img src="Gif.gif" alt="Logo">
+            <h2>ICT PROJECT</h2>
+        </div>
+        <ul>
+            <a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Website%20Ict.html" class="home-button">Home</a>
+            <a href="#overview">Overview</a>
+            <a href="#what-is-network">What is Network?</a>
+            <a href="#purpose">Purpose</a>
+                    <li>
+                        <a href="#types-of-networks">
+                            <span class="arrow">&#9654;</span> Types of Networks
+                        </a>
+                        <ul>
+                            <a href="Wired.html">Wired</a>
+                            <a href="Wireless.html" >Wireless</a>
+                            <a href="Lan.html" >LAN</a>
+                            <a href="Wan.html" >WAN</a>
+                            <a href="Man.html" >MAN</a>
+                        </ul>
+                    </li>
+            </li>
+            <a href="#network-characteristics">Network Characteristics</a>
+            <a href="#network-types">Important Network Characteristics</a>
+            <a href="#topology">Network Topology</a>
+            
+            <li>
+                <a href="#network-architectures">
+                    <span class="arrow">&#9654;</span> Network Architectures
+                </a>
+                <ul>
+                    <a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Peer%20to%20peer.html" >Peer-To-Peer Network</a>
+                    <a href="file:///C:/Users/Rehan/Desktop/ICT%20WEBSITE/Client%20Server.html" >Client/Server Network</a>
+                </ul>
+            </li>
+        </ul>
+    </div>
+    <div class="content">
+        <div class="top-section">
+            <div class="text-on-border">Network</div>
+            <div class="text-on-border2">Understanding the Fundamentals</div>
+        </div>
+        <div class="section" id="overview">
+            <h2>Overview</h2>
+            <h3>
+                A network consists of two or more computers linked to share resources, exchange files, 
+                or allow electronic communications. These connections can be made through cables, 
+                telephone lines, radio waves, satellites, or infrared beams.
+            </h3>
+            <div class="content-item">
+                <img src="https://img.icons8.com/ios-filled/50/000000/share.png" alt="Share Icon">
+                <p>Share resources, data, and applications efficiently across multiple devices.</p>
+            </div>
+        </div>
+        <div class="section" id="what-is-network">
+            <h2>What is a Network?</h2>
+            <h3>A network is a group of interconnected devices that communicate and share data.</h3>
+            <div class="content-item">
+                <img src="https://img.icons8.com/ios-filled/50/000000/connected.png" alt="Connected Icon">
+                <p>Devices communicate seamlessly and share information in real-time.</p>
+            </div>
+        </div>
+        <div class="section" id="purpose">
+            <h2>Purpose</h2>
+            <h3>Networks enable users to share information, collaborate, and access resources efficiently.</h3>
+            <div class="content-item">
+                <img src="https://img.icons8.com/ios-filled/50/000000/teamwork.png" alt="Teamwork Icon">
+                <p>Collaborate and share resources effortlessly across devices and networks.</p>
+            </div>
+        </div>
+
+        
+        <div class="section" id="types-of-networks">
+            <h2>Types of Networks</h2>
+            <ul>
+                <li>Wired Network</li>
+                <li>Wireless Network</li>
+            </ul>
+            <h3>Common types of networks include:</h3>
+            <ol>
+                <li>LAN</li>
+                <li>WAN</li>
+                <li>MAN</li>
+            </ol>
+        </div>
+        <div class="section" id="network-characteristics">
+            <h2>Basic Characteristics of Computer Network</h2>
+            <img src="Basic character.jpg" alt="Network Characteristics" 
+            style="display: block; margin: 20px auto; max-width: 40%; height: auto; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
+       </div>
+        <div class="section" id="network-types">
+            <h2>Four Important Network Characteristics</h2>
+            <table>
+                <tr>
+                    <td>Fault Tolerance</td>
+                    <td>Scalability</td>
+                    <td>Quality-of-Service (QoS)</td>
+                    <td>Security</td>
+                </tr>
+            </table>
+        </div>
+        <div class="section" id="topology">
+            <h2>Network Topology</h2>
+            <h3>Network topology defines the arrangement of devices and data transfer within the network:</h3>
+            <ul>
+                <li>Point-to-Point Topology</li>
+                <li>Mesh Topology</li>
+                <li>Star Topology</li>
+                <li>Bus Topology</li>
+                <li>Ring Topology</li>
+                <li>Tree Topology</li>
+                <li>Hybrid Topology</li>
+            </ul>
+        </div>
+        <div class="section" id="architecture">
+            <h2>Computer Network Architecture</h2>
+            <h3>Computer Network Architecture refers to the design of software, hardware, protocols, and transmission media.</h3>
+        </div>
+        
+        <div class="section" id="network-architectures">
+            <h2>Types of Network Architectures</h2>
+            <ul>
+                <li>Peer-To-Peer Network</li>
+                <li>Client/Server Network</li>
+            </ul>
+            <script>
+                document.querySelectorAll('.sidebar li > a').forEach(link => {
+                    link.addEventListener('click', event => {
+                        const subMenu = link.nextElementSibling;
+                        const arrow = link.querySelector('.arrow');
+                        if (subMenu) {
+                            event.preventDefault();
+                            subMenu.style.display = subMenu.style.display === 'block' ? 'none' : 'block';
+                            arrow.classList.toggle('open');
+                        }
+                    });
+                });
+            
+                document.querySelectorAll('.sidebar a[href^="#"]').forEach(anchor => {
+                    anchor.addEventListener('click', function (e) {
+                        e.preventDefault();
+                        const targetId = this.getAttribute('href').substring(1);
+                        const targetElement = document.getElementById(targetId);
+                        const offset = 20;
+                        const position = targetElement.offsetTop - offset;
+                        window.scrollTo({ top: position, behavior: 'smooth' });
+                    });
+                });
+            </script>
+                    
+        </div>
+        <footer>
+            <p>&copy; 2024 ICT Project by Rehan</p>
+        </footer>
+    </div>
+</body>
+</html>
